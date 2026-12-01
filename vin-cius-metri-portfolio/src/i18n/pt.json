@@ -135,7 +135,7 @@
     "projects": {
       "AlzheimerAssist": {
         "description": "Aplicação desenvolvida para auxiliar pessoas com Alzheimer e seus cuidadores, oferecendo recursos para organização da rotina, acompanhamento de atividades e maior autonomia do paciente.",
-        "category": "Software · Inteligência Artificial"
+        "category": "Software"
       },
       "LaudoPro": {
         "description": "Solução de automação de processos e documentos técnicos, otimizando a criação e organização de laudos técnicos de forma padronizada e eficiente.",

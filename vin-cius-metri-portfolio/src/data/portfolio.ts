@@ -233,7 +233,7 @@ export const projects: Project[] = [
       { type: "image", url: alzJogo, alt: "Jogo da memória" },
     ],
     technologies: ["Angular", "C#", ".NET", "PostgreSQL", "APIs REST"],
-    category: "Software · Inteligência Artificial",
+    category: "Software",
     filters: ["Full-Stack", "Backend", "Frontend"],
     features: [
       "Autenticação",
